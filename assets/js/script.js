@@ -81,3 +81,38 @@ if (jobSearch) {
 
   });
 }
+
+
+const jobTabButtons = document.querySelectorAll("#jobTabs .nav-link");
+const jobCards = document.querySelectorAll(".job-item");
+const noJobsMessage = document.getElementById("noJobs");
+
+jobTabButtons.forEach(tab => {
+
+    tab.addEventListener("click", function () {
+
+        jobTabButtons.forEach(item => item.classList.remove("active"));
+        this.classList.add("active");
+
+        const selectedCategory = this.dataset.filter;
+        let visibleJobs = 0;
+
+        jobCards.forEach(job => {
+
+            if (
+                selectedCategory === "all" ||
+                job.dataset.category === selectedCategory
+            ) {
+                job.classList.remove("d-none");
+                visibleJobs++;
+            } else {
+                job.classList.add("d-none");
+            }
+
+        });
+
+        noJobsMessage.classList.toggle("d-none", visibleJobs > 0);
+
+    });
+
+});
