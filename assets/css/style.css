@@ -1089,6 +1089,17 @@ color: #5F5F5F;
   padding: 15px 20px 20px;
 }
 
+
+.job-aval h4{
+      font-size: 22px;
+    font-weight: 600;
+    line-height: 30px;
+        margin-bottom: 12px;
+}
+.job-aval p{
+      font-size: 18px;
+    line-height: 29px;
+}
 /* Responsive */
 @media (max-width: 767px) {
   .accordion-button {
@@ -1199,6 +1210,13 @@ color: #5F5F5F;
 }
 
 @media (max-width: 1400px) {
+  .job-aval h4 {
+    font-size: 21px;
+  }
+  .job-aval p {
+    font-size: 17px;
+
+  }
 .job-details p {
     font-size: 16px;
     color: #000000;
@@ -1299,6 +1317,10 @@ color: #5F5F5F;
 }
 }
 @media (max-width: 1350px) {
+  .job-aval h4 {
+        font-size: 20px;
+        margin-bottom:8px;
+    }
     .navbar .nav-link {
         font-size: 18px;
     }
@@ -1556,6 +1578,13 @@ color: #5F5F5F;
 }
 
 @media (max-width: 1024px){
+      .job-aval p {
+        font-size: 16px;
+    }
+
+  .job-aval h4 {
+    font-size: 20px;
+  }
   .nav-btn-login {
     margin-left: 0px;
 }
@@ -1701,6 +1730,13 @@ color: #5F5F5F;
 }
 
 @media (max-width: 768px){
+  .job-aval h4 {
+        font-size: 18px;
+    }
+        .job-aval p {
+        font-size: 16px;
+        line-height: 26px;
+    }
 
       .hero-section h1 {
         font-size: 32px;
@@ -1791,6 +1827,14 @@ margin-bottom: 30px;
 }
 
 @media (max-width: 576px){
+      .job-aval h4 {
+        font-size: 17px;
+    }
+        .job-aval p {
+        font-size: 16px;
+        line-height: 26px;
+                padding: 0px 42px;
+    }
 
     .navbar .btn-outline-primary {
         font-size: 16px;
@@ -1971,6 +2015,11 @@ margin-bottom: 30px;
 }
 
 @media (max-width: 390px){
+      .job-aval p {
+        font-size: 16px;
+        line-height: 26px;
+        padding: 0px 22px;
+    }
     .hero-section h1 {
         font-size: 23px;
     }
@@ -2133,6 +2182,14 @@ margin-bottom: 30px;
     }
 }
 @media (max-width: 340px){
+      .job-aval p {
+        font-size: 16px;
+        line-height: 26px;
+        padding: 0px 12px;
+    }
+.job-aval h4 {
+        font-size: 16px;
+    }
   .hero-section h1 {
         font-size: 22px;
     }
